@@ -100,21 +100,21 @@ headroom floor, reserved     + 1.50 GB
 
       <p>The front end is conversation-first. Every session is stored in SQLite, so the thread and its entire tool-call history survive a restart, a crash, or a week off. The sidebar is the list of them, each pinned to a workspace root.</p>
 
-      <figure class="sheet" style="--tc:#1d4ed8">
+      <figure class="sheet" style="--tc:#015A4B">
         <img src="../Resources/panda-develop/GeneralUI.png" alt="The Panda-Develop desktop client: conversation list on the left, transcript on the right, model and VRAM in the header" loading="lazy">
         <figcaption><b>The client.</b> Fifty threads in the sidebar, each labelled with its workspace and profile. The header carries the resident model and what it is holding (20.9 of 24&nbsp;GB); the meter at top right is this thread&rsquo;s context budget.</figcaption>
       </figure>
 
       <p>A turn streams over SSE: text as it arrives, tool calls as collapsible cards, approval prompts inline. Reads run freely. <strong>Edits, MCP calls and unrecognised shell commands stop and ask</strong>, showing the exact proposed change first. Safe read-only commands (<code>git status</code>, <code>pytest</code>) are auto-approved by prefix. A config-driven deny list goes the other way: <code>shutdown</code>, <code>diskpart</code>, <code>reg delete</code>, <code>rm -rf /</code>, <code>git push --force</code>, <code>pip install</code> are refused outright, cannot be approved, and beat session-wide auto-approve. They are matched as substrings rather than prefixes, so a chained <code>cd x &amp;&amp; shutdown /s</code> can&rsquo;t smuggle one past. This runs on my daily driver with a shell tool in the list; that had to be built in from the start rather than retrofitted.</p>
 
-      <figure class="sheet" style="--tc:#1d4ed8">
+      <figure class="sheet" style="--tc:#015A4B">
         <img src="../Resources/panda-develop/ApprovalUI.png" alt="An approval card asking to allow a chained run_command, with Deny and Allow buttons" loading="lazy">
         <figcaption><b>An approval.</b> The subtitle is the policy explaining itself: <code>cd</code> isn&rsquo;t on the auto-approved list, and because the command is chained no prefix check applies to the rest of it anyway.</figcaption>
       </figure>
 
       <p>The file browser is a lazily-expanding tree of the session&rsquo;s workspace, and it isn&rsquo;t decorative. It is how I check the agent&rsquo;s work without alt-tabbing to an editor. Markdown opens <em>rendered</em>, with a Raw toggle when I want to fix a line myself, and every other text file opens straight into an editable pane with its own Save button, so a quick fix never needs a trip outside the tool. Images render inline, and anything else says plainly that it&rsquo;s binary and can&rsquo;t be previewed.</p>
 
-      <figure class="sheet" style="--tc:#1d4ed8">
+      <figure class="sheet" style="--tc:#015A4B">
         <img src="../Resources/panda-develop/PandaDevelopFileEdit.png" alt="The workspace file tree beside a rendered README.md, with Raw and Save controls in the corner" loading="lazy">
         <figcaption><b>Editing in place.</b> The workspace tree on the left, README.md rendered on the right, Raw and Save sitting right where I&rsquo;d reach for them.</figcaption>
       </figure>
@@ -128,7 +128,7 @@ headroom floor, reserved     + 1.50 GB
         <li><strong>Reasoning effort</strong> isn&rsquo;t fixed at creation; the <b>Think</b> dropdown changes it anytime. Each model exposes what it supports, and each level reserves real context, from 16,384 tokens at <code>low</code> up to 122,880 at <code>max</code>.</li>
       </ul>
 
-      <figure class="sheet" style="--tc:#1d4ed8; max-width:560px; margin:0 auto 18px;">
+      <figure class="sheet" style="--tc:#015A4B; max-width:560px; margin:0 auto 18px;">
         <img src="../Resources/panda-develop/NewConversationUI.png" alt="The New conversation dialog: workspace, a list of profiles, a reasoning row, and tool chips" loading="lazy">
         <figcaption><b>Everything a thread is, decided once.</b> Each profile previews what it costs and what it would leave free, and the footer does the subtraction: 131,072 of context, less the 16,384 reserved for output at this reasoning level, is 114,688 tokens to actually work in.</figcaption>
       </figure>
@@ -145,7 +145,7 @@ headroom floor, reserved     + 1.50 GB
 
       <p>The desktop client isn&rsquo;t the only way in. A companion mobile app talks to the same daemon, so a thread I started at my desk is right there to pick back up from my phone.</p>
 
-      <figure class="sheet" style="--tc:#1d4ed8; max-width:360px; margin:0 auto 18px;">
+      <figure class="sheet" style="--tc:#015A4B; max-width:360px; margin:0 auto 18px;">
         <img src="../Resources/panda-develop/PandaDevelopPhoneApp.jpg" alt="The Panda-Develop mobile app showing a list of existing conversation threads, each labelled with its workspace path and profile" loading="lazy">
         <figcaption><b>Same daemon, different screen.</b> The mobile client reads the same SQLite-backed threads as the desktop app, so a conversation started at the desk is ready to continue on the go.</figcaption>
       </figure>
