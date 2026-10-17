@@ -14,10 +14,10 @@
   --border-2:    #cbd5e1;
   --text:        #0f172a;
   --muted:       #556070;
-  --accent:      #1d4ed8;
-  --accent-2:    #1e40af;
-  --accent-dim:  rgba(29, 78, 216, 0.08);
-  --accent-glow: rgba(29, 78, 216, 0.18);
+  --accent:      #015A4B;
+  --accent-2:    #01463a;
+  --accent-dim:  rgba(1, 90, 75, 0.08);
+  --accent-glow: rgba(1, 90, 75, 0.18);
   --green:       #10b981;
   --green-dim:   rgba(16, 185, 129, 0.1);
   --max:         1060px;
@@ -228,7 +228,7 @@ nav {
   bottom: 2px;
   width: 100%;
   height: 3px;
-  background: linear-gradient(90deg, var(--accent), rgba(29,78,216,0));
+  background: linear-gradient(90deg, var(--accent), rgba(1,90,75,0));
   border-radius: 2px;
 }
 
