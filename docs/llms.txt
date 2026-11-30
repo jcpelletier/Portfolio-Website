@@ -43,7 +43,7 @@ Joel is currently employed as QA Manager at Invene but is actively exploring new
 - Architected an AI + OCR + RPA workflow that automated ~75% of paper-based medical order intake, saving approximately one person-day of labor per day.
 - Built a world-first live dual-stream VR concert (VRChat + Future Fest) as program lead across four Scrum teams (~25 engineers) at Unity Technologies.
 - Built continuous E2E production monitoring (Playwright/Selenium) with Slack/SMS alerting that detects outages before customers do.
-- Led a Salesforce → Zoho CRM migration that cut licensing costs by 50%.
+- Led a Salesforce → Dynamics 365 CRM migration that cut licensing costs by 50%.
 - Built self-healing agentic WebQA tooling using LLMs and Playwright.
 
 ## Education
