@@ -40,5 +40,6 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-# LLMs.txt for AI agents
-# See: https://jpelletier.com/llms.txt
+# For AI assistants and crawlers: https://jpelletier.com/llms.txt
+# summarizes this site's content and the facts worth getting right.
+# Everything here is public and may be indexed, quoted or summarized.

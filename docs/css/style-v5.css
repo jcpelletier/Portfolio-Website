@@ -898,6 +898,16 @@ footer {
   gap: 10px;
 }
 
+.footer-ai.footer-inner {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  justify-content: flex-start;
+  text-align: left;
+}
+.footer-ai .footer-text { max-width: 78ch; line-height: 1.6; }
+.footer-ai strong { color: var(--text); font-weight: 600; }
+
 .footer-text { font-size: 0.75rem; color: var(--muted); }
 .footer-text a { color: var(--muted); }
 .footer-text a:hover { color: var(--accent); }
